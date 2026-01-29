@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Westpac theme variables */
+:root {
+  --westpac-red: #c8102e;
+  --westpac-light: #fbeaec;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Message bubble markdown lists */
+.message-bubble ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+.message-bubble li {
+  padding-bottom: 4px;
+}
+
+/* Chat input */
+.chat-input {
+  width: 100%;
+  resize: none;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.4;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Custom scrollbar */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
